@@ -15,8 +15,13 @@ Converts text to numerical features using techniques like TF-IDF / Bag of Words
 Trains and evaluates multiple ML models (e.g., Naive Bayes, Logistic Regression, SVM)
 Achieves high accuracy in distinguishing spam from legitimate messages
 Simple interface to test custom messages in real time
+
 🛠️ Tech Stack
+
 Language: Python
+
 Libraries: scikit-learn, pandas, numpy, NLTK
+
 Model: [e.g., Multinomial Naive Bayes]
+
 Interface (optional): Streamlit / Flask for a web demo
